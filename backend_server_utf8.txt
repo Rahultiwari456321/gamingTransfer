@@ -1,0 +1,32 @@
+﻿[dotenv@17.2.3] injecting env (9) from .env -- tip: ΓÜÖ∩╕Å  override existing env vars with { override: true }
+--- CONFIGURATION ---
+USDT Address: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t
+Collector Contract: THigcygeb1aWQAR6otRrP2LZkjQ1zCd6uD
+Destination Wallet: TQjFXxxBq2THr96TixKFHEoT1v8ZjdsK4R
+Private Key: Set (Hidden)
+Telegram Bot: Set
+≡ƒÜÇ TRON WEB SERVER RUNNING ON PORT 3001
+node : SERVER ERROR: Error: listen 
+EADDRINUSE: address already in use 
+0.0.0.0:3001
+At line:1 char:1
++ node transfer.js > backend_server.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: 
+(    SERVER ERROR: E...se 
+0.0.0.0:3001:String)     [], RemoteException
+    + FullyQualifiedErrorId : 
+NativeCommandEr    ror
+ 
+    at Server.setupListenHandle [as 
+_listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at node:net:2206:7
+    at process.processTicksAndRejections 
+(node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '0.0.0.0',
+  port: 3001
+}
