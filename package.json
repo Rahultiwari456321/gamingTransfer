@@ -1,4 +1,11 @@
 {
+  "name": "gaming-transfer-backend",
+  "version": "1.0.0",
+  "description": "Backend for TRC20 transfer",
+  "main": "transfer.js",
+  "scripts": {
+    "start": "node transfer.js"
+  },
   "dependencies": {
     "async-mutex": "^0.5.0",
     "axios": "^1.13.5",
